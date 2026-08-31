@@ -1,0 +1,7 @@
+{
+  "name": "AI Mirror Communication Coach",
+  "description": "Virtual communication trainer analyzing webcam, microphone, speech, facial expressions, eye contact, and posture in real-time.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
